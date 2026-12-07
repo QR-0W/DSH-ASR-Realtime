@@ -1,6 +1,6 @@
 {
   "name": "dsh-asr-realtime",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "private": true,
   "description": "Realtime speech input for DeepSeek Harness with live captions, recoverable transcripts and GitHub-maintained releases.",
   "license": "MIT",
@@ -36,7 +36,7 @@
   ],
   "engines": {
     "node": "^22.19.0 || >=24.0.0",
-    "dsh": "0.2.2-rc.1 || 0.2.2-rc.4"
+    "dsh": "0.2.2-rc.4 || 0.2.2-rc.5"
   },
   "packageManager": "pnpm@10.18.0",
   "keywords": [
@@ -74,15 +74,15 @@
   },
   "peerDependencies": {
     "@deepseek-ai/cordis": "~4.1.0",
-    "@deepseek-ai/dsh-client-connection": "0.2.2-rc.1 || 0.2.2-rc.4",
-    "@deepseek-ai/dsh-client-locale": "0.2.2-rc.1 || 0.2.2-rc.4",
-    "@deepseek-ai/dsh-client-ui-conversation": "0.2.2-rc.1 || 0.2.2-rc.4",
-    "@deepseek-ai/dsh-client-ui-renderer": "0.2.2-rc.1 || 0.2.2-rc.4",
-    "@deepseek-ai/dsh-client-ui-session": "0.2.2-rc.1 || 0.2.2-rc.4",
-    "@deepseek-ai/dsh-client-ui-settings": "0.2.2-rc.1 || 0.2.2-rc.4",
-    "@deepseek-ai/dsh-credentials": "0.2.2-rc.1 || 0.2.2-rc.4",
-    "@deepseek-ai/dsh-host-webserver": "0.2.2-rc.1 || 0.2.2-rc.4",
-    "@deepseek-ai/dsh-settings": "0.2.2-rc.1 || 0.2.2-rc.4",
+    "@deepseek-ai/dsh-client-connection": "0.2.2-rc.4 || 0.2.2-rc.5",
+    "@deepseek-ai/dsh-client-locale": "0.2.2-rc.4 || 0.2.2-rc.5",
+    "@deepseek-ai/dsh-client-ui-conversation": "0.2.2-rc.4 || 0.2.2-rc.5",
+    "@deepseek-ai/dsh-client-ui-renderer": "0.2.2-rc.4 || 0.2.2-rc.5",
+    "@deepseek-ai/dsh-client-ui-session": "0.2.2-rc.4 || 0.2.2-rc.5",
+    "@deepseek-ai/dsh-client-ui-settings": "0.2.2-rc.4 || 0.2.2-rc.5",
+    "@deepseek-ai/dsh-credentials": "0.2.2-rc.4 || 0.2.2-rc.5",
+    "@deepseek-ai/dsh-host-webserver": "0.2.2-rc.4 || 0.2.2-rc.5",
+    "@deepseek-ai/dsh-settings": "0.2.2-rc.4 || 0.2.2-rc.5",
     "@deepseek-ai/schemastery": "~3.19.0",
     "react": "^18.2.0"
   },
@@ -92,7 +92,7 @@
     }
   },
   "devDependencies": {
-    "@deepseek-ai/dsh-client-ui-slots": "0.2.2-rc.4",
+    "@deepseek-ai/dsh-client-ui-slots": "0.2.2-rc.5",
     "@deepseek-ai/cordis": "~4.1.0",
     "@deepseek-ai/schemastery": "~3.19.0",
     "@types/node": "^22.0.0",

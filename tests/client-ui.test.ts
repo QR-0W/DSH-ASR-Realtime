@@ -158,7 +158,7 @@ it('展示品牌版本与手动 Releases 链接，不提供更新检查入口', 
   const slots = await components()
   await act(async () => { renderer = create(createElement(slots.get('settings.plugins.tab'))) })
   expect(renderer!.root.findByType('h2').children.join('')).toBe('DSH-ASR-Realtime')
-  expect(renderer!.root.findAllByType('p').some(node => node.children.join('').includes('v0.5.0'))).toBe(true)
+  expect(renderer!.root.findAllByType('p').some(node => node.children.join('').includes('v0.5.2'))).toBe(true)
   const link = renderer!.root.findByProps({ href: 'https://github.com/QR-0W/DSH-ASR-Realtime/releases' })
   expect(link.children.join('')).toBe('GitHub Releases')
   expect(link.props.target).toBe('_blank')

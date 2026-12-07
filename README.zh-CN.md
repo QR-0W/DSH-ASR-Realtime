@@ -3,14 +3,14 @@
 <p align="center">
   <a href="https://github.com/QR-0W/DSH-ASR-Realtime"><img alt="GitHub 仓库" src="https://img.shields.io/badge/GitHub-QR--0W%2FDSH--ASR--Realtime-181717?logo=github&style=flat-square"></a>
   <a href="https://github.com/QR-0W/DSH-ASR-Realtime/releases"><img alt="发布归档" src="https://img.shields.io/badge/releases-固定版本归档-2F81F7?style=flat-square"></a>
-  <img alt="包版本 0.5.0" src="https://img.shields.io/badge/package-0.5.0-347D39?style=flat-square">
+  <img alt="包版本 0.5.2" src="https://img.shields.io/badge/package-0.5.2-347D39?style=flat-square">
   <img alt="MIT 许可证" src="https://img.shields.io/badge/license-MIT-6F42C1?style=flat-square">
 </p>
 <p align="center"><a href="README.md">English</a> · <a href="docs/MAINTENANCE.md">维护政策</a> · <a href="CHANGELOG.md">更新记录</a></p>
 
 本插件为 DeepSeek Harness（DSH）提供云端语音识别。使用已配置的麦克风或快捷键说话，查看实时字幕，并将识别文字追加到当前会话草稿。默认只写入草稿；自动发送需要显式开启。
 
-包名：`dsh-asr-realtime@0.5.0`。发布物是 GitHub 上按版本固定的 `.tgz` 归档。本项目不通过 npm 安装或更新。
+包名：`dsh-asr-realtime@0.5.2`。发布物是 GitHub 上按版本固定的 `.tgz` 归档。本项目不通过 npm 安装或更新。
 
 ## 功能
 
@@ -30,8 +30,8 @@
 
 | DSH 版本 | 支持状态 |
 | --- | --- |
-| `0.2.2-rc.1` | 属于已测试的兼容范围 |
-| `0.2.2-rc.4` | 属于已测试的兼容范围；本轮维护以此版本为主要验收目标 |
+| `0.2.2-rc.4` | 属于已测试的兼容范围 |
+| `0.2.2-rc.5` | 属于已测试的兼容范围；本轮维护以此版本为主要验收目标 |
 | 其他版本 | 未验证，不作兼容声明 |
 
 包要求 Node.js `^22.19.0 || >=24.0.0`。兼容范围只包含项目实际执行过验证的版本；打包成功本身不能证明 GUI 或麦克风验收通过。

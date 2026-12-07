@@ -3,14 +3,14 @@
 <p align="center">
   <a href="https://github.com/QR-0W/DSH-ASR-Realtime"><img alt="GitHub repository" src="https://img.shields.io/badge/GitHub-QR--0W%2FDSH--ASR--Realtime-181717?logo=github&style=flat-square"></a>
   <a href="https://github.com/QR-0W/DSH-ASR-Realtime/releases"><img alt="Release assets" src="https://img.shields.io/badge/releases-fixed%20tag%20assets-2F81F7?style=flat-square"></a>
-  <img alt="Package version 0.5.0" src="https://img.shields.io/badge/package-0.5.0-347D39?style=flat-square">
+  <img alt="Package version 0.5.2" src="https://img.shields.io/badge/package-0.5.2-347D39?style=flat-square">
   <img alt="MIT license" src="https://img.shields.io/badge/license-MIT-6F42C1?style=flat-square">
 </p>
 <p align="center"><a href="README.zh-CN.md">简体中文</a> · <a href="docs/MAINTENANCE.md">Maintenance policy</a> · <a href="CHANGELOG.md">Changelog</a></p>
 
 This plugin adds cloud speech recognition to DeepSeek Harness (DSH). Speak with a configured microphone or shortcut, view the live transcript, and add the recognized text to the active conversation draft. Draft-only behavior is the default; automatic submission is an explicit setting.
 
-Package: `dsh-asr-realtime@0.5.0`. Releases are distributed as versioned `.tgz` assets from GitHub. This project does not use npm as its installation or update channel.
+Package: `dsh-asr-realtime@0.5.2`. Releases are distributed as versioned `.tgz` assets from GitHub. This project does not use npm as its installation or update channel.
 
 ## Features
 
@@ -30,8 +30,8 @@ Only behavior accepted for a release is part of that release's support claim. Se
 
 | DSH version | Support status |
 | --- | --- |
-| `0.2.2-rc.1` | In the tested compatibility scope |
-| `0.2.2-rc.4` | In the tested compatibility scope; primary target for this maintenance round |
+| `0.2.2-rc.4` | In the tested compatibility scope |
+| `0.2.2-rc.5` | In the tested compatibility scope; primary target for this maintenance round |
 | Other versions | Not verified; no compatibility claim |
 
 The package requires Node.js `^22.19.0 || >=24.0.0`. Compatibility entries are limited to versions exercised by the project checks; successful packaging alone does not establish GUI or microphone acceptance.
