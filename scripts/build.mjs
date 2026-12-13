@@ -1,7 +1,7 @@
 import { build } from 'esbuild'
 import { mkdir, copyFile } from 'node:fs/promises'
 await mkdir('lib', { recursive: true })
-await build({ entryPoints: ['src/index.ts'], outfile: 'lib/index.js', bundle: true, platform: 'node', format: 'esm', packages: 'external', target: 'node22' })
+await build({ entryPoints: ['src/index.ts'], outfile: 'lib/index.js', bundle: true, platform: 'node', format: 'esm', packages: 'external', target: 'node24' })
 // Harness loads client bundles through its CommonJS module factory, not browser ESM imports.
 // Adapted from forrestahha/dsh-voice-input's MIT build configuration.
 await build({ entryPoints: ['src/client/index.tsx'], outfile: 'lib/client.js', bundle: true, platform: 'browser', format: 'cjs', packages: 'external', target: 'es2022',

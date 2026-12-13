@@ -64,7 +64,7 @@ it('未追加文字在关闭提示和切换会话后可恢复，并阻止下一�
 
 it('脏表单保留基础版本号；保存时禁止继续编辑字段', async () => {
   const slots = await components()
-  await act(async () => { renderer = create(createElement(slots.get('settings.plugins.tab'))) })
+  await act(async () => { renderer = create(createElement(slots.get('plugins.bundle.config'))) })
   act(() => renderer!.root.findByProps({ 'aria-label': '识别模型' }).props.onChange({ target: { value: 'my-model' } }))
   act(() => { mocks.snapshot = { ...mocks.snapshot, revision: 1, model: 'external-model' }; for (const fn of mocks.listeners) fn() })
   const saving = Promise.withResolvers<any>()
@@ -80,7 +80,7 @@ it('脏表单保留基础版本号；保存时禁止继续编辑字段', async (
 it('设置页可单独关闭实时字幕并保存', async () => {
   const slots = await components()
   mocks.save.mockImplementation(async (form: any) => ({ ...form, configured: true, writable: true, revision: 1 }))
-  await act(async () => { renderer = create(createElement(slots.get('settings.plugins.tab'))) })
+  await act(async () => { renderer = create(createElement(slots.get('plugins.bundle.config'))) })
   const toggle = () => renderer!.root.findByProps({ 'aria-label': '显示实时字幕' })
   expect(toggle().props.checked).toBe(true)
   act(() => toggle().props.onChange({ target: { checked: false } }))
@@ -156,7 +156,7 @@ it('失焦、隐藏和外部点击只中断保留，字幕内选择文字与原�
 
 it('展示品牌版本与手动 Releases 链接，不提供更新检查入口', async () => {
   const slots = await components()
-  await act(async () => { renderer = create(createElement(slots.get('settings.plugins.tab'))) })
+  await act(async () => { renderer = create(createElement(slots.get('plugins.bundle.config'))) })
   expect(renderer!.root.findByType('h2').children.join('')).toBe('DSH-ASR-Realtime')
   expect(renderer!.root.findAllByType('p').some(node => node.children.join('').includes('v0.5.2'))).toBe(true)
   const link = renderer!.root.findByProps({ href: 'https://github.com/QR-0W/DSH-ASR-Realtime/releases' })

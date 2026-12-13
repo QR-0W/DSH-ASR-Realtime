@@ -3,7 +3,7 @@ import type {} from '@deepseek-ai/dsh-client-locale/client'
 import { useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore, type RefObject } from 'react'
 import type { SessionState } from './session.ts'
 
-declare module '@deepseek-ai/dsh-client-ui-slots' {
+declare module '@deepseek-ai/dsh-client-ui-slots/client' {
   interface LocaleNamespaceMap {
     'dsh-listener-caption': 'recording' | 'connecting' | 'finishing' | 'waiting' | 'draft' | 'autoSend'
   }
@@ -38,7 +38,7 @@ export function registerCaptionLocale(ctx: Context): void {
 }
 export function LiveCaption({ state, anchor, autoSend, locale }: {
   state: SessionState
-  anchor: RefObject<HTMLButtonElement>
+  anchor: RefObject<HTMLButtonElement | null>
   autoSend: boolean
   locale: Context['locale']
 }) {

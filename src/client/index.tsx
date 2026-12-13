@@ -3,7 +3,7 @@ import type {} from '@deepseek-ai/dsh-client-ui-renderer/client'
 import type {} from '@deepseek-ai/dsh-client-ui-settings/client'
 import type {} from '@deepseek-ai/dsh-client-ui-session/client'
 import type { InputState } from '@deepseek-ai/dsh-client-ui-conversation/client'
-import type { PropsRuntime } from '@deepseek-ai/dsh-client-ui-slots'
+import type { PropsRuntime } from '@deepseek-ai/dsh-client-ui-slots/client'
 import { useEffect, useRef, useState, useSyncExternalStore } from 'react'
 import { defaults, validatePreferences, workspaceFromHost, VERSION, type SettingsView, type Preferences } from '../shared.ts'
 import { settings } from './settings.ts'
@@ -263,7 +263,6 @@ export function apply(ctx: Context): void {
   bundleSlots.inject('plugins.bundle.config', () => bundleSlots.register({
     name: 'plugins.bundle.config', key: 'dsh-asr-realtime',
   }, ({ view }) => view === 'summary' ? null : <VoiceSettings/>))
-  ctx.slots.inject('settings.plugins.tab', () => ctx.slots.register({ name: 'settings.plugins.tab', id: 'dsh-listener', order: 65, label: () => 'DSH-ASR-Realtime' }, VoiceSettings))
   ctx.effect(() => () => { for (const session of sessions) void session.finish(true); sessions.clear(); owner = undefined })
   void settings.refresh().catch(() => undefined)
 }
